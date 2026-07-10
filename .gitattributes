@@ -1,0 +1,4 @@
+# Loom is a text-first repository. Normalize all text files to LF in both
+# the index and the working tree, so Windows hosts and Linux sandboxes see
+# identical bytes. Binary patterns will be added when binaries first appear.
+* text=auto eol=lf
