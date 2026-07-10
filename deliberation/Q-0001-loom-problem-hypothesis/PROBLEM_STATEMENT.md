@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Artifact | deliberation/Q-0001-loom-problem-hypothesis/PROBLEM_STATEMENT.md |
-| Status | DRAFT |
+| Status | DRAFT — audit verdict: revise substantially (see ADVERSARIAL_AUDIT.md, AUDIT_DISPOSITION.md); NOT accepted; rewrite follows Q-0002 |
 | Owner | Chief Architect |
 | Answers | Q-0001 |
 | Epistemic status | Hypothesis throughout, except where marked otherwise. The strongest evidence currently available is the Project Principal's own multi-platform practice (direct observation, n=1) plus the Chief Architect's domain expertise (inference). Nothing below is established fact until Q-0002 evidence arrives. |
