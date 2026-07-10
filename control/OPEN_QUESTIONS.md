@@ -13,7 +13,7 @@ Entry fields: ID, question, priority, status, dependencies, owner. Question stat
 ## Q-0001 — Loom problem hypothesis
 
 - Question: What precise, falsifiable problem is Loom attempting to solve, and what observable conditions would show that existing agent harnesses already solve it sufficiently?
-- Priority: 1 · Status: PLANNED · Dependencies: none · Owner: Chief Architect
+- Priority: 1 · Status: ACTIVE · Dependencies: none · Owner: Chief Architect
 - Deliverable: PROBLEM_STATEMENT.md defining intended users or systems; current pain or limitation; observable consequences; candidate gap hypotheses; candidate baseline categories (no named baselines asserted as established before Q-0002); falsification criteria; explicit non-problems; and the evidence required from Q-0002.
 
 ## Q-0002 — Current harness landscape and falsification attempt
